@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#FFFFFF">
+    <LinearLayout android:orientation="vertical" android:padding="20dp" android:gravity="center" android:layout_height="match_parent" android:layout_width="match_parent">
+        <TextView android:text="&#128241; &#128737;" android:textSize="64sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:text="Fast &amp; Secure Payments" android:textSize="22sp" android:textColor="@color/text" android:layout_marginTop="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        <TextView android:text="Send money, pay bills, recharge and more - all in one place." android:textSize="14sp" android:textColor="@color/grey" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/start" android:text="Get Started &#8594;" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="16dp" android:background="@drawable/btn" android:textColor="#FFFFFF" android:textAllCaps="false"/>
+    </LinearLayout>
+</ScrollView>

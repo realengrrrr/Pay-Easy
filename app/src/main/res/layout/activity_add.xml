@@ -1,0 +1,36 @@
+<?xml version="1.0" ?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#FFFFFF">
+    <LinearLayout android:orientation="vertical" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="&#8592;" android:textSize="24sp" android:textColor="@color/text" android:id="@+id/back" android:paddingRight="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:text="Add Money" android:textSize="19sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        </LinearLayout>
+        <TextView android:text="Enter Amount" android:textSize="14sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        <EditText android:id="@+id/amount" android:text="1000" android:inputType="number" android:maxLength="6" android:textSize="28sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp" android:background="@drawable/card"/>
+        <LinearLayout android:orientation="horizontal" android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:layout_margin="3dp" android:background="@drawable/card" android:id="@+id/a500" android:layout_height="wrap_content">
+                <TextView android:text="&#8377;" android:textSize="24sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:text="500" android:textSize="11sp" android:textColor="@color/text" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:layout_margin="3dp" android:background="@drawable/card" android:id="@+id/a1000" android:layout_height="wrap_content">
+                <TextView android:text="&#8377;" android:textSize="24sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:text="1000" android:textSize="11sp" android:textColor="@color/text" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:layout_margin="3dp" android:background="@drawable/card" android:id="@+id/a2000" android:layout_height="wrap_content">
+                <TextView android:text="&#8377;" android:textSize="24sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:text="2000" android:textSize="11sp" android:textColor="@color/text" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:layout_margin="3dp" android:background="@drawable/card" android:id="@+id/a5000" android:layout_height="wrap_content">
+                <TextView android:text="&#8377;" android:textSize="24sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:text="5000" android:textSize="11sp" android:textColor="@color/text" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:text="Pay Using" android:textSize="14sp" android:textColor="@color/text" android:layout_marginTop="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        <RadioGroup android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:text="UPI" android:checked="true" android:id="@+id/rUPI" android:layout_width="match_parent" android:layout_height="56dp" android:buttonTint="@color/primary"/>
+            <RadioButton android:text="Debit / Credit Card" android:checked="false" android:id="@+id/rDeb" android:layout_width="match_parent" android:layout_height="56dp" android:buttonTint="@color/primary"/>
+            <RadioButton android:text="Net Banking" android:checked="false" android:id="@+id/rNet" android:layout_width="match_parent" android:layout_height="56dp" android:buttonTint="@color/primary"/>
+        </RadioGroup>
+        <Button android:id="@+id/pay" android:text="Add Money" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="16dp" android:background="@drawable/btn" android:textColor="#FFFFFF" android:textAllCaps="false"/>
+    </LinearLayout>
+</ScrollView>

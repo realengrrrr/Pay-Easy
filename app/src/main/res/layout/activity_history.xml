@@ -1,0 +1,51 @@
+<?xml version="1.0" ?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#FFFFFF">
+    <LinearLayout android:orientation="vertical" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="&#8592;" android:textSize="24sp" android:textColor="@color/text" android:id="@+id/back" android:paddingRight="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:text="Transaction History" android:textSize="19sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        </LinearLayout>
+        <TextView android:text="Today" android:textSize="14sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:padding="10dp" android:layout_marginTop="8dp" android:background="@drawable/card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="&#8595;" android:textSize="22sp" android:textColor="@color/primary" android:layout_width="44dp" android:layout_height="wrap_content"/>
+            <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+                <TextView android:text="Received from Rahul Verma" android:textSize="14sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+                <TextView android:text="UPI &#8226; 10:24 AM" android:textSize="12sp" android:textColor="@color/grey" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <TextView android:text="+ &#8377;2,000" android:textSize="16sp" android:textColor="#168A45" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:padding="10dp" android:layout_marginTop="8dp" android:background="@drawable/card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="&#8593;" android:textSize="22sp" android:textColor="@color/primary" android:layout_width="44dp" android:layout_height="wrap_content"/>
+            <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+                <TextView android:text="Paid to Electricity Bill" android:textSize="14sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+                <TextView android:text="UPI &#8226; 09:10 AM" android:textSize="12sp" android:textColor="@color/grey" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <TextView android:text="- &#8377;1,450" android:textSize="16sp" android:textColor="#D32F2F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:padding="10dp" android:layout_marginTop="8dp" android:background="@drawable/card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="&#8593;" android:textSize="22sp" android:textColor="@color/primary" android:layout_width="44dp" android:layout_height="wrap_content"/>
+            <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+                <TextView android:text="Paid to Jio Recharge" android:textSize="14sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+                <TextView android:text="UPI &#8226; 08:30 AM" android:textSize="12sp" android:textColor="@color/grey" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <TextView android:text="- &#8377;349" android:textSize="16sp" android:textColor="#D32F2F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        </LinearLayout>
+        <TextView android:text="Yesterday" android:textSize="14sp" android:textColor="@color/text" android:layout_marginTop="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:padding="10dp" android:layout_marginTop="8dp" android:background="@drawable/card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="&#8595;" android:textSize="22sp" android:textColor="@color/primary" android:layout_width="44dp" android:layout_height="wrap_content"/>
+            <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+                <TextView android:text="Received from Priya Singh" android:textSize="14sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+                <TextView android:text="UPI &#8226; 06:15 PM" android:textSize="12sp" android:textColor="@color/grey" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <TextView android:text="+ &#8377;500" android:textSize="16sp" android:textColor="#168A45" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:padding="10dp" android:layout_marginTop="8dp" android:background="@drawable/card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="&#8593;" android:textSize="22sp" android:textColor="@color/primary" android:layout_width="44dp" android:layout_height="wrap_content"/>
+            <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+                <TextView android:text="Paid to Amazon" android:textSize="14sp" android:textColor="@color/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+                <TextView android:text="UPI &#8226; 02:10 PM" android:textSize="12sp" android:textColor="@color/grey" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <TextView android:text="- &#8377;1,299" android:textSize="16sp" android:textColor="#D32F2F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
